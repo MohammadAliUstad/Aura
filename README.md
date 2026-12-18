@@ -2,8 +2,6 @@
 
 <h1>Aura</h1>
 
-<p><i>Make your phone come alive: charging animations, edge lighting, a dynamic island and more, all drawn on the device.</i></p>
-
 </div>
 
 ---
@@ -46,6 +44,8 @@ Aura is built on the same structure and theme system as [Sessions](https://githu
 
 ## Technical Architecture
 
+Aura runs every effect from one foreground service and draws them in Compose overlay windows, on the same structure and theme system as Sessions.
+
 ```text
 Language:             Kotlin
 UI Framework:         Jetpack Compose (Material 3)
@@ -78,6 +78,7 @@ com.aura.fx
 ```
 
 ### Tech Stack
+
 * **Kotlin** - Modern, concise, and safe programming language.
 * **Jetpack Compose** - Declarative UI toolkit, also used to draw the overlay windows.
 * **Material 3** - Latest Material Design system for beautiful, accessible UIs.
@@ -140,14 +141,16 @@ The license covers the code, not the brand. The **Aura** name, the **Yugen Tech*
 
 If you publish a fork, give it a different name, icon and application ID, and don't present it as an official Aura release. You're welcome to describe it as "based on Aura" and link back here. See [`NOTICE.md`](NOTICE.md) for details.
 
-### Credits
-
-- Edge light comet trail adapted from [prince11jose/edgeLighting](https://github.com/prince11jose/edgeLighting) (MIT)
-- Camera cutout sizing adapted from [ajitpal/dynamic-island-android](https://github.com/ajitpal/dynamic-island-android) (MIT)
-
 ### Contributing and licensing
 
 By submitting a pull request, you agree that your contribution is licensed under GPL-3.0-or-later.
+
+---
+
+## 🙏 Credits
+
+- Edge light comet trail adapted from [prince11jose/edgeLighting](https://github.com/prince11jose/edgeLighting) (MIT)
+- Camera cutout sizing adapted from [ajitpal/dynamic-island-android](https://github.com/ajitpal/dynamic-island-android) (MIT)
 
 ---
 

@@ -4,10 +4,6 @@
 
 <p><i>Make your phone come alive: charging animations, edge lighting, a dynamic island and more, all drawn on the device.</i></p>
 
-<br/>
-
-[Report Bug](https://github.com/MohammadAliUstad/Aura/issues) · [Request Feature](https://github.com/MohammadAliUstad/Aura/issues) · [Download Latest Release](https://github.com/MohammadAliUstad/Aura/releases)
-
 </div>
 
 ---

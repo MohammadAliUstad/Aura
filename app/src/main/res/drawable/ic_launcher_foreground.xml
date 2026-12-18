@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A glowing ring with a spark: Aura's mark. Adaptive-icon safe zone is the middle 66dp. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:pathData="M54,30 A24,24 0 1,1 31.2,46.6">
+        <aapt:attr xmlns:aapt="http://schemas.android.com/aapt" name="android:strokeColor">
+            <gradient
+                android:type="sweep"
+                android:centerX="54"
+                android:centerY="54"
+                android:startColor="#FF00E5FF"
+                android:centerColor="#FF8C7BFF"
+                android:endColor="#FFFF4081" />
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,44 L56.6,51.4 L64,54 L56.6,56.6 L54,64 L51.4,56.6 L44,54 L51.4,51.4 Z" />
+</vector>

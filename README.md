@@ -128,12 +128,26 @@ Pull requests are welcome: fork the repo, make your change on a branch, and open
 
 ## 📄 License
 
-No license has been chosen for Aura yet, so all rights are reserved for now.
+Aura is free and open source software, licensed under the **GNU General Public License v3.0 or later** (`GPL-3.0-or-later`). See [`LICENSE`](LICENSE) for the full text and [`NOTICE.md`](NOTICE.md) for the copyright notice and additional terms.
+
+In short, you may use, study, modify and share the code. If you distribute a modified version, you must release its full source code under the same license and keep the copyright notices.
+
+- **Google libraries:** an additional permission allows the app to be built with Firebase and Google Play services.
+
+### Name and branding
+
+The license covers the code, not the brand. The **Aura** name, the **Yugen Tech** name, the logo and the app icon are **not** licensed under the GPL and remain all rights reserved.
+
+If you publish a fork, give it a different name, icon and application ID, and don't present it as an official Aura release. You're welcome to describe it as "based on Aura" and link back here. See [`NOTICE.md`](NOTICE.md) for details.
 
 ### Credits
 
 - Edge light comet trail adapted from [prince11jose/edgeLighting](https://github.com/prince11jose/edgeLighting) (MIT)
 - Camera cutout sizing adapted from [ajitpal/dynamic-island-android](https://github.com/ajitpal/dynamic-island-android) (MIT)
+
+### Contributing and licensing
+
+By submitting a pull request, you agree that your contribution is licensed under GPL-3.0-or-later.
 
 ---
 
